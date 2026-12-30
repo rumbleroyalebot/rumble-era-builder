@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from "@angular/core";
+import { ChangeDetectionStrategy, Component, EventEmitter, Input, Output } from "@angular/core";
 import { FormsModule, ReactiveFormsModule } from "@angular/forms";
 import { MatButtonModule } from "@angular/material/button";
 import { MatFormFieldModule } from "@angular/material/form-field";
@@ -12,6 +12,7 @@ import { PhraseForm } from "src/app/models/forms/phrase-form";
 import { ImagePreviewComponent } from "src/app/components/image-preview/image-preview.component";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-mass-event-builder-section",
   standalone: true,
   imports: [

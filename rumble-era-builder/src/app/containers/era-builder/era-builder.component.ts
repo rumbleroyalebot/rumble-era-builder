@@ -1,4 +1,4 @@
-import { Component, HostListener, OnInit } from "@angular/core";
+import { ChangeDetectionStrategy, Component, HostListener, OnInit } from "@angular/core";
 import { MatSnackBar } from "@angular/material/snack-bar";
 import { UntilDestroy, untilDestroyed } from "@ngneat/until-destroy";
 import {
@@ -31,6 +31,7 @@ import { debounceTime } from "rxjs";
 
 @UntilDestroy()
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: "./era-builder.component.html",
   styleUrls: ["./era-builder.component.less"],
   standalone: true,

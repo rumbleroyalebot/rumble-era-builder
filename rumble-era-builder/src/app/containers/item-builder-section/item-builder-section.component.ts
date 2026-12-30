@@ -1,4 +1,4 @@
-import { Component, Input, Output, EventEmitter } from "@angular/core";
+import { ChangeDetectionStrategy, Component, Input, Output, EventEmitter } from "@angular/core";
 import { IFormGroup, RxReactiveFormsModule } from "@rxweb/reactive-form-validators";
 import { ItemForm } from "src/app/models/forms/item-form";
 import { PhraseForm } from "src/app/models/forms/phrase-form";
@@ -11,6 +11,7 @@ import { MatFormFieldModule } from "@angular/material/form-field";
 import { FormsModule, ReactiveFormsModule } from "@angular/forms";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-item-builder-section",
   templateUrl: "./item-builder-section.component.html",
   styleUrls: ["./item-builder-section.component.less"],

@@ -1,7 +1,15 @@
-import { Component, Renderer2, ElementRef, AfterViewInit, OnDestroy } from "@angular/core";
+import {
+  ChangeDetectionStrategy,
+  Component,
+  Renderer2,
+  ElementRef,
+  AfterViewInit,
+  OnDestroy,
+} from "@angular/core";
 import { RouterLink } from "@angular/router";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-faq",
   standalone: true,
   templateUrl: "./faq.component.html",

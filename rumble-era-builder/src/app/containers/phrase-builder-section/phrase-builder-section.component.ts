@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from "@angular/core";
+import { ChangeDetectionStrategy, Component, Input, OnInit } from "@angular/core";
 import { AbstractControl, FormsModule, ReactiveFormsModule } from "@angular/forms";
 import {
   IFormGroup,
@@ -13,6 +13,7 @@ import { MatInputModule } from "@angular/material/input";
 import { MatFormFieldModule } from "@angular/material/form-field";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-phrase-builder-section",
   templateUrl: "./phrase-builder-section.component.html",
   styleUrls: ["./phrase-builder-section.component.less"],

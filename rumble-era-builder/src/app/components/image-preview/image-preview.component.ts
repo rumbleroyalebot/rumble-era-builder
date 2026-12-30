@@ -1,6 +1,7 @@
-import { Component, Input } from "@angular/core";
+import { ChangeDetectionStrategy, Component, Input } from "@angular/core";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-image-preview",
   standalone: true,
   imports: [],

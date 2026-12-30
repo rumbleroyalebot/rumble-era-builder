@@ -1,6 +1,6 @@
 # RumbleEraBuilder
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.0.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.0 and now runs on Angular 22. It needs Node.js 22.22.3+ or 24.15+.
 
 ## Development server
 
