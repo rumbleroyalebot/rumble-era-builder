@@ -1,7 +1,8 @@
 import { ComponentFixture, TestBed } from "@angular/core/testing";
 
 import { MainEraInfoComponent } from "./main-era-info.component";
-import { AppModule } from "src/app/app.module";
+import { IFormGroup, RxFormBuilder } from "@rxweb/reactive-form-validators";
+import { EraMainForm } from "src/app/models/forms/era-main-form";
 
 describe("MainEraInfoComponent", () => {
   let component: MainEraInfoComponent;
@@ -9,10 +10,13 @@ describe("MainEraInfoComponent", () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      imports: [AppModule, MainEraInfoComponent],
+      imports: [MainEraInfoComponent],
     });
     fixture = TestBed.createComponent(MainEraInfoComponent);
     component = fixture.componentInstance;
+    component.formGroup = TestBed.inject(RxFormBuilder).formGroup(
+      EraMainForm,
+    ) as IFormGroup<EraMainForm>;
     fixture.detectChanges();
   });
 

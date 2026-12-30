@@ -1,5 +1,6 @@
 import { ComponentFixture, TestBed } from "@angular/core/testing";
-import { AppModule } from "src/app/app.module";
+import { provideHttpClient } from "@angular/common/http";
+import { provideHttpClientTesting } from "@angular/common/http/testing";
 import { EraBuilderComponent } from "./era-builder.component";
 
 describe("EraBuilderComponent", () => {
@@ -7,8 +8,10 @@ describe("EraBuilderComponent", () => {
   let fixture: ComponentFixture<EraBuilderComponent>;
 
   beforeEach(() => {
+    localStorage.removeItem("eraAutoSave");
     TestBed.configureTestingModule({
-      imports: [AppModule, EraBuilderComponent],
+      imports: [EraBuilderComponent],
+      providers: [provideHttpClient(), provideHttpClientTesting()],
     });
     fixture = TestBed.createComponent(EraBuilderComponent);
     component = fixture.componentInstance;
