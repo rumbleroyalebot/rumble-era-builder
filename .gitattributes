@@ -1,1 +1,4 @@
 * text eol=crlf
+# Images must never get line ending conversion
+*.png binary
+*.ico binary
